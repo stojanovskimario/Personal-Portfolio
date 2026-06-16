@@ -27,7 +27,7 @@ export const projects = [
     description:
       'A responsive, performance-focused personal portfolio template built with clean design, strong typography, and easy content customization.',
     technologies: ['Vite', 'React', 'React Router', 'Framer Motion'],
-    githubLink: 'https://github.com/stojanovskimario/portfolio',
+    githubLink: 'https://github.com/stojanovskimario/Personal-Portfolio',
   },
 ]
 
