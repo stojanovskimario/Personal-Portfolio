@@ -223,7 +223,7 @@
 .textLink svg { transition: transform .2s; }
 .textLink:hover svg { transform: translateX(3px); }
 
-.projectsGrid, .about {
+.projectsGrid, .split {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 56px clamp(20px, 2vw, 36px);
@@ -250,7 +250,7 @@
   line-height: 1.25;
 }
 
-.card p, .about p, .contact p {
+.card p, .split p, .timeline p, .contact p {
   color: var(--body);
   letter-spacing: -.015em;
   line-height: 1.6;
@@ -284,8 +284,72 @@
   border-radius: 99px;
 }
 
-.about p, .contact p { font-size: clamp(1.06rem, 1.34vw, 1.25rem); }
-.about p + p, .contact p { margin-top: 18px; }
+.split > p, .contact p { font-size: clamp(1.06rem, 1.34vw, 1.25rem); }
+.contact p { margin-top: 18px; }
+.timeline {
+  --axis: 33%;
+  --gap: clamp(24px, 3vw, 44px);
+  list-style: none;
+  margin: clamp(30px, 3vw, 48px) 0 0;
+  padding: 0;
+}
+
+.timeline li {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--axis) 1fr;
+}
+
+.timeline li:not(:last-child) { padding-bottom: 38px; }
+.timeline li:not(:last-child)::before {
+  content: '';
+  position: absolute;
+  left: var(--axis);
+  top: 1rem;
+  height: 100%;
+  width: 1px;
+  background: var(--edge);
+}
+
+.timeline li::after {
+  content: '';
+  position: absolute;
+  left: var(--axis);
+  top: 1rem;
+  transform: translate(-50%, -50%);
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--muted);
+  background: var(--paper);
+  border-radius: 50%;
+}
+
+.timeline li[aria-current]::after {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+.timeline span {
+  padding-right: var(--gap);
+  text-align: right;
+  color: var(--muted);
+  font-size: .93rem;
+  line-height: 2rem;
+}
+
+.timeline li > div { padding-left: var(--gap); }
+.timeline h3 { font-size: 1.4rem; line-height: 2rem; letter-spacing: -.035em; font-weight: 600; }
+.timeline strong { font-weight: 500; }
+.timeline p { margin-top: 10px; }
+
+@media (max-width: 900px) {
+  .timeline { --axis: 10px; }
+  .timeline li { display: block; }
+  .timeline span, .timeline li > div { padding: 0 0 0 36px; }
+  .timeline span { display: block; text-align: left; font-size: .86rem; }
+  .timeline li:not(:last-child) { padding-bottom: 26px; }
+}
 .contact h2 { font-size: clamp(3rem, 6vw, 6rem); }
 .contactLinks { gap: 12px; margin-block: 24px; flex-wrap: wrap; }
 .contactLinks a { font-size: clamp(1.07rem, 1.9vw, 1.7rem); font-weight: 550; letter-spacing: -.03em; gap: 8px; }
@@ -313,6 +377,10 @@
   .actions { gap: 10px; }
 }
 
+@media (max-width: 900px) {
+  .nav { gap: 21px; font-size: .875rem; }
+}
+
 @media (max-width: 760px) {
   .navInner { display: flex; justify-content: space-between; }
   .brand { font-size: 1.78rem; }
@@ -335,9 +403,9 @@
   .lead { max-width: 26em; font-size: 1.06rem; margin-top: 20px; }
   .actions { margin-top: 24px; }
   .actions a { padding-inline: 20px; }
-  .projectsGrid, .about { grid-template-columns: 1fr; gap: 40px; }
+  .projectsGrid, .split { grid-template-columns: 1fr; gap: 40px; }
   .portrait { width: min(100%, 410px); justify-self: center; }
-  .about { gap: 20px; }
+  .split { gap: 20px; }
   .section { padding-block: 36px 48px; }
   .section h1, .section h2 { font-size: clamp(1.48rem, 6vw, 2.3rem); }
   .contact h2 { font-size: 11vw; }

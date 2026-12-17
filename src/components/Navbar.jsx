@@ -5,7 +5,7 @@ import { ThemeToggle } from './ThemeToggle.jsx'
 import { SocialLinks } from './SocialLinks.jsx'
 import styles from '../styles/portfolio.module.css'
 
-const sections = ['Home', 'Projects', 'About', 'Contact']
+const sections = ['Home', 'Projects', 'Experience', 'About', 'Contact']
 
 export function Navbar({ theme, onToggleTheme }) {
   const { pathname, hash } = useLocation()
@@ -23,9 +23,10 @@ export function Navbar({ theme, onToggleTheme }) {
     const update = () => {
       if (gallery) return setActive('Projects')
       if (scrollY + innerHeight >= document.documentElement.scrollHeight - 2) {
-        // On tall screens both final sections may fit below the sticky header.
-        if (hash === '#about' && document.getElementById('about')?.getBoundingClientRect().top >= 0) {
-          return setActive('About')
+        // Several sections can share the same scroll position on tall screens.
+        const selected = sections.find(section => hash === '#' + section.toLowerCase())
+        if (selected && document.getElementById(hash.slice(1))?.getBoundingClientRect().top >= 0) {
+          return setActive(selected)
         }
         return setActive('Contact')
       }

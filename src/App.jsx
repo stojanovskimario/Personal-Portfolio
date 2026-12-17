@@ -6,6 +6,7 @@ import { Hero } from './components/Hero.jsx'
 import { Navbar } from './components/Navbar.jsx'
 import { Projects } from './components/Projects.jsx'
 import { About } from './components/About.jsx'
+import { Experience } from './components/Experience.jsx'
 import styles from './styles/portfolio.module.css'
 
 function Home() {
@@ -13,6 +14,7 @@ function Home() {
     <>
       <Hero />
       <Projects featured />
+      <Experience />
       <About />
       <Contact />
     </>
@@ -34,8 +36,8 @@ export default function App() {
 
   useEffect(() => {
     document.title = pathname === '/projects'
-      ? 'Projects — Mario Stojanovski'
-      : 'Mario Stojanovski — Full-stack Developer'
+      ? 'Projects - Mario Stojanovski'
+      : 'Mario Stojanovski - Full Stack Developer'
 
     const target = document.getElementById(hash.slice(1))
     if (target) {
