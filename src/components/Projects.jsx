@@ -1,42 +1,29 @@
-import { motion } from 'framer-motion'
+import { ArrowLeft, ArrowRight } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import { projects } from '../data/projects.js'
 import { ProjectCard } from './ProjectCard.jsx'
 import styles from '../styles/portfolio.module.css'
 
-const sectionFade = {
-  hidden: { opacity: 0, y: 20 },
-  show: {
-    opacity: 1,
-    y: 0,
-    transition: { staggerChildren: 0.08 },
-  },
-}
-
-export function Projects() {
+export function Projects({ featured = false }) {
+  const visible = featured ? projects.slice(0, 2) : projects
   return (
-    <motion.section
-      id="projects"
-      className={styles.section}
-      initial="hidden"
-      whileInView="show"
-      viewport={{ once: true, amount: 0.2 }}
-      variants={sectionFade}
-    >
+    <section id="projects" tabIndex={-1} className={styles.section} aria-labelledby="work-heading">
       <div className={styles.sectionHeader}>
-        <p className={styles.kicker}>Projects</p>
-        <h2 className={styles.sectionTitle}>A few projects</h2>
-        <p className={styles.sectionLead}>
-          These examples show a clean product mindset, responsive layout work, and a
-          balance of usability, structure, and visual clarity.
-        </p>
+        {featured ? (
+          <>
+            <h2 id="work-heading">Selected projects</h2>
+            <Link to="/projects" className={styles.textLink}>All projects <ArrowRight /></Link>
+          </>
+        ) : (
+          <>
+            <h1 id="work-heading">All projects</h1>
+            <Link to="/" className={styles.textLink}><ArrowLeft /> Back home</Link>
+          </>
+        )}
       </div>
-
       <div className={styles.projectsGrid}>
-        {projects.map((project) => (
-          <ProjectCard key={project.title} project={project} />
-        ))}
+        {visible.map(project => <ProjectCard key={project.title} project={project} />)}
       </div>
-    </motion.section>
+    </section>
   )
 }
-

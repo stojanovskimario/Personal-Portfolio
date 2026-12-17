@@ -1,55 +1,27 @@
-import { motion } from 'framer-motion'
+import { ArrowUpRight, CirclePlay } from 'lucide-react'
 import styles from '../styles/portfolio.module.css'
-
-const cardFade = {
-  hidden: { opacity: 0, y: 18 },
-  show: { opacity: 1, y: 0 },
-}
 
 export function ProjectCard({ project }) {
   return (
-    <motion.article
-      className={styles.projectCard}
-      variants={cardFade}
-      whileHover={{ y: -4 }}
-      transition={{ type: 'spring', stiffness: 240, damping: 22 }}
-    >
-      <div className={styles.projectMeta}>
-        <p className={styles.projectTag}>Selected Project</p>
-      </div>
-
-      <h3 className={styles.projectTitle}>{project.title}</h3>
-      <p className={styles.projectDescription}>{project.description}</p>
-
-      <div className={styles.techList} aria-label={`${project.title} technologies`}>
-        {project.technologies.map((technology) => (
-          <span key={technology} className={styles.techChip}>
-            {technology}
-          </span>
-        ))}
-      </div>
-
-      <div className={styles.projectLinks}>
-        <a
-          href={project.githubLink}
-          target="_blank"
-          rel="noreferrer"
-          className={`${styles.button} ${styles.buttonSecondary}`}
-        >
-          GitHub
-        </a>
-        {project.demoLink ? (
-          <a
-            href={project.demoLink}
-            target="_blank"
-            rel="noreferrer"
-            className={`${styles.button} ${styles.buttonGhost}`}
-          >
-            Live Demo
+    <article className={styles.card}>
+      <a href={project.githubLink} target="_blank" rel="noreferrer"
+        aria-label={project.title + ' on GitHub'}>
+        <div className={styles.cover}>
+          <img src={project.image} alt="" loading="lazy" width="1120" height="680" />
+        </div>
+        <h3>{project.title} <ArrowUpRight /></h3>
+      </a>
+      <p>{project.description}</p>
+      <div className={styles.cardMeta}>
+        <ul aria-label="Technologies">
+          {project.technologies.map(tech => <li key={tech}>{tech}</li>)}
+        </ul>
+        {project.demoLink && (
+          <a href={project.demoLink} target="_blank" rel="noreferrer" className={styles.textLink}>
+            <CirclePlay /> Watch demo
           </a>
-        ) : null}
+        )}
       </div>
-    </motion.article>
+    </article>
   )
 }
-

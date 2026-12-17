@@ -1,33 +1,52 @@
+import visionCraft from '../assets/visioncraft.svg'
+import learning from '../assets/learning.svg'
+import pipeline from '../assets/pipeline.svg'
+import phones from '../assets/phones.svg'
+import forum from '../assets/forum.svg'
+import portfolio from '../assets/portfolio.svg'
+
 export const projects = [
   {
+    title: 'VisionCraft Studio',
+    image: visionCraft,
+    description: 'Preview effects like vintage film, noir, and VHS on individual cards. Select a card to apply the effect to your photo or video.',
+    technologies: ['React', 'Python', 'Vite'],
+    githubLink: 'https://github.com/stojanovskimario/VisionCraft-Studio',
+  },
+  {
     title: 'Online Learning Platform',
-    description:
-      'A comprehensive online learning platform that offers a wide range of courses, interactive quizzes, and progress tracking features to enhance the learning experience.',
-    technologies: ['React', 'Vite', 'CSS', 'PostgreSQL', 'Spring Boot'],
+    image: learning,
+    description: 'My team built Learnix so students can explore courses, take quizzes, and track their progress across lessons.',
+    technologies: ['React', 'Spring Boot', 'PostgreSQL'],
+    demoLink: 'https://www.youtube.com/watch?v=NYSwEs40i28',
     githubLink: 'https://github.com/stojanovskimario/Online-Learning-Platform',
-    //demoLink: '',
+  },
+  {
+    title: 'KIII — Application Deployment',
+    image: pipeline,
+    description: 'I containerized the frontend and backend, configured Kubernetes, and used GitHub Actions to build and publish both images to Docker Hub on every push to main.',
+    technologies: ['Docker', 'Docker Compose', 'GitHub Actions', 'Kubernetes'],
+    githubLink: 'https://github.com/stojanovskimario/KIII-project',
   },
   {
     title: 'Phone Aggregator',
-    description:
-      'A full-stack phone aggregator application that allows users to browse and compare different phone models, built with React for the frontend and Spring Boot for the backend.',
-    technologies: ['React Router', 'React', 'Spring Boot', 'PostgreSQL', 'CSS'],
-    githubLink: 'https://github.com/marioGitW/phone-aggregator/',
+    image: phones,
+    description: 'A searchable catalog that brings phone offers together so shoppers can compare prices and specifications.',
+    technologies: ['React', 'Spring Boot', 'PostgreSQL'],
+    githubLink: 'https://github.com/stojanovskimario/phone-aggregator-project',
   },
   {
     title: 'Forum Community Platform',
-    description:
-      'A basic forum platform built with React, featuring user authentication, post creation, and comment threads.',
-    technologies: ['React', 'Firebase Authentication', 'Firestore', 'CSS'],
-    githubLink: 'https://github.com/stojanovskimario/forum-community-platform',
-    //demoLink: '',
+    image: forum,
+    description: 'A community forum where members can sign in, start discussions, and reply in comment threads.',
+    technologies: ['React', 'Firebase Authentication', 'Firestore'],
+    githubLink: 'https://github.com/stojanovskimario/Forum-Community-Platform',
   },
   {
     title: 'Personal Portfolio',
-    description:
-      'A responsive, performance-focused personal portfolio template built with clean design, strong typography, and easy content customization.',
-    technologies: ['Vite', 'React', 'React Router', 'Framer Motion'],
+    image: portfolio,
+    description: 'My personal site brings together my projects, experience, and contact details in a responsive layout with light and dark themes.',
+    technologies: ['React', 'Vite', 'React Router'],
     githubLink: 'https://github.com/stojanovskimario/Personal-Portfolio',
   },
 ]
-

@@ -1,111 +1,69 @@
+@font-face {
+  font-family: Geist;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('@fontsource-variable/geist/files/geist-latin-wght-normal.woff2') format('woff2');
+}
+
 :root {
   color-scheme: light;
-  --color-bg: #f5f7fb;
-  --color-surface: rgba(255, 255, 255, 0.78);
-  --color-bg-elevated: #ffffff;
-  --color-text: #5f6472;
-  --color-text-strong: #0f172a;
-  --color-border: rgba(15, 23, 42, 0.08);
-  --color-accent: #6d5efc;
-  --color-accent-strong: #5748f2;
-  --color-accent-soft: rgba(109, 94, 252, 0.18);
-  --shadow-soft: 0 20px 50px rgba(15, 23, 42, 0.08);
-
-  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  font-size: 16px;
-  line-height: 1.5;
-  font-weight: 400;
-  color: var(--color-text);
-  background:
-    radial-gradient(circle at top, rgba(109, 94, 252, 0.12), transparent 32%),
-    var(--color-bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
+  --paper: #faf9f6;
+  --ink: #1a1917;
+  --body: #55544f;
+  --muted: #686760;
+  --rule: #deddd7;
+  --edge: #cccac3;
+  --accent: #f95320;
+  --green: #259559;
+  --content: min(84%, 1220px);
+  --header: clamp(76px, 6.3vw, 96px);
+  font: 400 16px/1.5 Geist, Arial, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
 
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --color-bg: #0b1020;
-  --color-surface: rgba(15, 23, 42, 0.72);
-  --color-bg-elevated: #121a2f;
-  --color-text: #a8b0c1;
-  --color-text-strong: #f8fafc;
-  --color-border: rgba(148, 163, 184, 0.16);
-  --color-accent: #8b7cff;
-  --color-accent-strong: #a193ff;
-  --color-accent-soft: rgba(139, 124, 255, 0.2);
-  --shadow-soft: 0 24px 60px rgba(2, 6, 23, 0.4);
-  background:
-    radial-gradient(circle at top, rgba(139, 124, 255, 0.12), transparent 32%),
-    var(--color-bg);
+  --paper: #181817;
+  --ink: #f6f5ee;
+  --body: #c1bfb6;
+  --muted: #a9a89e;
+  --rule: #383834;
+  --edge: #53534d;
+  --accent: #ff6b38;
+  --green: #61cd8b;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    color-scheme: dark;
-    --color-bg: #0b1020;
-    --color-surface: rgba(15, 23, 42, 0.72);
-    --color-bg-elevated: #121a2f;
-    --color-text: #a8b0c1;
-    --color-text-strong: #f8fafc;
-    --color-border: rgba(148, 163, 184, 0.16);
-    --color-accent: #8b7cff;
-    --color-accent-strong: #a193ff;
-    --color-accent-soft: rgba(139, 124, 255, 0.2);
-    --shadow-soft: 0 24px 60px rgba(2, 6, 23, 0.4);
-  }
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  min-width: 320px;
-  background: var(--color-bg);
-  color: var(--color-text);
-}
-
-body,
-button,
-input,
-textarea {
-  font: inherit;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-button,
-input,
-textarea {
-  color: inherit;
-}
-
+* { box-sizing: border-box; }
+body, figure, p, h1, h2, h3, ul { margin: 0; }
+button, a { color: inherit; -webkit-tap-highlight-color: transparent; }
 button {
+  font: inherit;
+  padding: 0;
+  border: 0;
+  background: transparent;
   cursor: pointer;
 }
 
-img,
-svg {
-  display: block;
-  max-width: 100%;
-}
+a { text-decoration: none; }
+img, svg { display: block; }
+svg { flex-shrink: 0; }
+a, button { transition: color .18s, background-color .18s, border-color .18s; }
+:where(main, section) { scroll-margin-top: var(--header); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+[tabindex="-1"]:focus { outline: none; }
+::selection { background: #ffc09b; color: #181817; }
 
-#root {
-  min-height: 100vh;
+@media (max-width: 1050px) {
+  :root { --content: 89%; }
 }
-
-::selection {
-  background: color-mix(in srgb, var(--color-accent) 25%, transparent);
-  color: var(--color-text-strong);
+@media (max-width: 760px) {
+  :root { --header: 68px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
 }

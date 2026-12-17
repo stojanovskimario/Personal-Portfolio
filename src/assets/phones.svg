@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" font-family="Arial, Helvetica, sans-serif" fill="#161d1c">
+  <title>A phone comparison interface and a sage green phone</title>
+  <defs>
+    <linearGradient id="background" x2=".8" y2="1">
+      <stop stop-color="#e4eedf"/>
+      <stop offset="1" stop-color="#9fb6a7"/>
+    </linearGradient>
+    <linearGradient id="metal" x1=".15" y1="0" x2=".88" y2="1">
+      <stop stop-color="#6a766d"/>
+      <stop offset=".07" stop-color="#ecefe9"/>
+      <stop offset=".12" stop-color="#656d65"/>
+      <stop offset=".24" stop-color="#343a36"/>
+      <stop offset=".41" stop-color="#cdd6ce"/>
+      <stop offset=".5" stop-color="#edefec"/>
+      <stop offset=".65" stop-color="#6d746a"/>
+      <stop offset=".9" stop-color="#212927"/>
+      <stop offset="1" stop-color="#b4c2ba"/>
+    </linearGradient>
+    <linearGradient id="titanium" x1=".1" y1=".02" x2=".86" y2=".96">
+      <stop stop-color="#d5e1d8"/>
+      <stop offset=".23" stop-color="#b3c7bb"/>
+      <stop offset=".58" stop-color="#92a99d"/>
+      <stop offset="1" stop-color="#667f73"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="1" y2=".1">
+      <stop stop-color="#a8b3ac"/>
+      <stop offset=".17" stop-color="#f0f7f0"/>
+      <stop offset=".37" stop-color="#5a685f"/>
+      <stop offset=".66" stop-color="#838c85"/>
+      <stop offset="1" stop-color="#38443c"/>
+    </linearGradient>
+    <linearGradient id="lens-rim" x2=".9" y2="1">
+      <stop stop-color="#f9fffd"/>
+      <stop offset=".23" stop-color="#a2aca3"/>
+      <stop offset=".33" stop-color="#e3e9e4"/>
+      <stop offset=".52" stop-color="#52625a"/>
+      <stop offset=".78" stop-color="#1d2523"/>
+      <stop offset="1" stop-color="#c2c9bd"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".42" cy=".44">
+      <stop stop-color="#223248"/>
+      <stop offset=".32" stop-color="#0b1118"/>
+      <stop offset=".56" stop-color="#273139"/>
+      <stop offset=".69" stop-color="#0b0e10"/>
+      <stop offset=".93" stop-color="#151c1d"/>
+      <stop offset="1" stop-color="#050708"/>
+    </radialGradient>
+    <radialGradient id="flash">
+      <stop stop-color="#fff9e9"/><stop offset=".76" stop-color="#efecd7"/><stop offset="1" stop-color="#aab0a1"/>
+    </radialGradient>
+    <linearGradient id="amber" x2="1" y2="1">
+      <stop stop-color="#fff0ce"/><stop offset=".4" stop-color="#fac098"/><stop offset="1" stop-color="#dc7146"/>
+    </linearGradient>
+    <linearGradient id="screen" x2=".5" y2="1">
+      <stop stop-color="#f4cc8b"/><stop offset=".4" stop-color="#e77147"/><stop offset=".7" stop-color="#663042"/><stop offset="1" stop-color="#17162b"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".9" y2=".8">
+      <stop stop-color="#d4e8ff"/><stop offset=".35" stop-color="#7487b2"/><stop offset=".5" stop-color="#1a2745"/><stop offset=".86" stop-color="#59789b"/><stop offset="1" stop-color="#c2d5eb"/>
+    </linearGradient>
+    <filter id="floating" x="-60%" y="-40%" width="240%" height="200%">
+      <feDropShadow dx="23" dy="28" stdDeviation="29" flood-color="#133627" flood-opacity=".28"/>
+      <feDropShadow dx="3" dy="7" stdDeviation="7" flood-color="#11231e" flood-opacity=".22"/>
+    </filter>
+    <filter id="raised" x="-40%" y="-40%" width="200%" height="200%">
+      <feDropShadow dx="3" dy="6" stdDeviation="4.5" flood-color="#1f3830" flood-opacity=".55"/>
+    </filter>
+    <g id="lens">
+      <circle r="42" fill="url(#lens-rim)" stroke="#49554c" filter="url(#raised)"/>
+      <circle r="38" fill="#101312" stroke="#2b3230" stroke-width="1.5"/>
+      <circle r="34" fill="#101212" stroke="#393c3d" stroke-width="1.5"/>
+      <circle r="27" fill="url(#glass)" stroke="#050606" stroke-width="3"/>
+      <circle r="19" fill="#080c11" stroke="#303837"/>
+      <circle r="13" fill="#111c27" stroke="#172131" stroke-width="3"/>
+      <circle r="7" fill="#080b0f"/>
+      <ellipse cx="-6" cy="-8" rx="7.5" ry="4.5" transform="rotate(-30)" fill="#7791d3" opacity=".62"/>
+      <ellipse cx="5" cy="9" rx="6" ry="3" fill="#614fad" opacity=".45"/>
+      <circle cx="7" cy="-5" r="3" fill="#c6e7ff" opacity=".5"/>
+      <path d="M-30-13A32 32 0 0 1 4-32" stroke="#fff" stroke-width="2" opacity=".12" fill="none"/>
+    </g>
+    <g id="small-lens">
+      <circle r="7.9" fill="#373941" stroke="#ebebed" stroke-width=".65"/>
+      <circle r="6.3" fill="#12131b"/><circle r="3.7" fill="#27344c"/><circle r="2.5" fill="#18171f"/>
+      <circle cx="-1.7" cy="-2.3" r="1.1" fill="#a5bcde"/>
+    </g>
+  </defs>
+  <path fill="url(#background)" d="M0 0H1120V680H0Z"/>
+
+  <g transform="translate(577 100) rotate(12 194 386)">
+    <rect width="396" height="808" rx="70" fill="url(#metal)" stroke="#62776e" stroke-width="2" filter="url(#floating)"/>
+    <rect x="8" y="5" width="384" height="800" rx="65" fill="url(#titanium)" stroke="url(#edge)" stroke-width="4"/>
+    <rect x="13" y="9" width="373" height="789" rx="60" stroke="#f3fff7" stroke-opacity=".57" stroke-width="2" fill="none"/>
+    <path d="M0 141h9m-9 5h9m377-5h11m-11 5h11" stroke="#79867d" stroke-width="2"/>
+    <rect x="393" y="238" width="6" height="99" rx="3" fill="url(#edge)"/>
+    <rect x="-3" y="243" width="8" height="77" rx="4" fill="url(#edge)"/>
+    <rect x="25" y="25" width="207" height="207" rx="55" fill="url(#titanium)" stroke="#dcebe2" stroke-width="3" filter="url(#raised)"/>
+    <rect x="30" y="29" width="198" height="198" rx="51" fill="#bec9c0" fill-opacity=".4" stroke="#748a7c" stroke-opacity=".42" stroke-width="1.5"/>
+    <use href="#lens" x="82" y="79"/>
+    <use href="#lens" x="82" y="176"/>
+    <use href="#lens" x="172" y="128"/>
+    <circle cx="169" cy="61" r="17" fill="url(#flash)" stroke="#849a8b" stroke-width="2"/>
+    <circle cx="169" cy="61" r="11" stroke="#e1dac2" stroke-width="2" fill="none"/>
+    <circle cx="171" cy="195" r="19" fill="#29342e" stroke="#82988e" stroke-width="3"/>
+    <circle cx="170" cy="194" r="13" fill="#202b28"/>
+    <circle cx="207" cy="177" r="3.6" fill="#35463b"/>
+    <path d="M173 400a30 30 0 1 0 55 17h-26m-1-34a30 30 0 0 1 23 11" stroke="#526e5f" stroke-width="8" stroke-linecap="round" opacity=".55" fill="none"/>
+  </g>
+
+  <g transform="translate(167 78) rotate(-10 193 392)">
+    <rect width="395" height="812" rx="69" fill="url(#metal)" stroke="#565c59" stroke-width="2" filter="url(#floating)"/>
+    <rect x="-4" y="146" width="6" height="39" rx="3" fill="url(#edge)"/>
+    <rect x="-5" y="214" width="8" height="67" rx="4" fill="url(#edge)"/>
+    <rect x="-5" y="300" width="8" height="67" rx="4" fill="url(#edge)"/>
+    <rect x="392" y="237" width="7" height="100" rx="3.5" fill="url(#edge)"/>
+    <rect x="4" y="3" width="386" height="805" rx="66" fill="#101113" stroke="#343637" stroke-width="2"/>
+    <rect x="15" y="14" width="364" height="782" rx="55" fill="#fff"/>
+    <rect x="144" y="26" width="106" height="30" rx="15" fill="#090b0c"/>
+    <circle cx="234" cy="41" r="7" fill="#161e26"/>
+    <circle cx="235" cy="40" r="3.5" fill="#222b3b"/>
+    <text x="58" y="49" font-size="17" font-weight="700">9:41</text>
+    <path d="M288 47v-3m5 3v-6m5 6v-9m5 9V35" fill="none" stroke="#151515" stroke-width="3.2" stroke-linecap="round"/>
+    <rect x="315" y="36" width="22" height="12" rx="3.5" stroke="#202222" stroke-width="1.3" fill="none"/>
+    <rect x="317" y="38" width="18" height="8" rx="1.5" fill="#181818"/>
+    <path d="M340 40v4" stroke="#202222" stroke-width="2"/>
+    <path d="m57 93-9 9 9 9m-9-9h23m253-10v22l9-6 9 6V92Z" fill="none" stroke="#161d1c" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="43" y="172" font-size="36" font-weight="700" letter-spacing="-1.5">Compare</text>
+    <path d="M43 195H351" stroke="#e4e8e7" stroke-width="1.5"/>
+    <rect x="40" y="221" width="147" height="193" rx="18" fill="#fbf5ee"/>
+    <rect x="207" y="221" width="147" height="193" rx="18" fill="#edf1f5"/>
+    <rect x="59" y="256" width="62" height="127" rx="10" fill="url(#amber)" stroke="#bd805a" stroke-width="1.4"/>
+    <rect x="62" y="260" width="39" height="39" rx="10" fill="#d99a73" stroke="#fde3cb"/>
+    <use href="#small-lens" x="72" y="271"/><use href="#small-lens" x="72" y="288"/><use href="#small-lens" x="88" y="280"/>
+    <rect x="96" y="254" width="67" height="132" rx="12" fill="url(#screen)" stroke="#252225" stroke-width="3"/>
+    <path d="M98 305q59-35 63-4v34q-30-28-63-4Zm0 44q15-22 63 14v-12q-35-40-63-2Z" fill="#ffca9e" opacity=".8"/>
+    <rect x="119" y="258" width="22" height="6" rx="3" fill="#101215"/>
+    <rect x="227" y="256" width="64" height="127" rx="7" fill="url(#blue)" stroke="#627181" stroke-width="1.4"/>
+    <use href="#small-lens" x="239" y="269"/><use href="#small-lens" x="239" y="288"/><use href="#small-lens" x="239" y="307"/>
+    <rect x="263" y="254" width="67" height="132" rx="7" fill="url(#blue)" stroke="#202226" stroke-width="3"/>
+    <path d="M265 305q47 2 63-38v32q-35 35-63 6Zm0 48q24-31 63-22v43q-28-31-63-21Z" fill="#c5d6ea" opacity=".61"/>
+    <circle cx="297" cy="261" r="2.6" fill="#111"/>
+    <circle cx="197" cy="316" r="21" fill="#192621" stroke="#fff" stroke-width="4"/>
+    <text x="197" y="321" text-anchor="middle" fill="#fff" font-size="12" font-weight="700">VS</text>
+    <g text-anchor="middle" font-size="18" font-weight="700" letter-spacing="-.5">
+      <text x="114" y="447">iPhone 16 Pro</text>
+      <text x="281" y="447">Galaxy S25</text>
+    </g>
+    <rect x="41" y="479" width="313" height="46" rx="23" fill="#edf1ef"/>
+    <rect x="43" y="481" width="152" height="42" rx="21" fill="#1f332a"/>
+    <g font-size="15" font-weight="700" text-anchor="middle">
+      <text x="119" y="508" fill="#fff">Overview</text>
+      <text x="274" y="508" fill="#52695b">All specs</text>
+      <text x="197" y="570" fill="#647169">Display</text>
+      <text x="112" y="614" font-size="21">6.3″</text>
+      <text x="280" y="614" font-size="21">6.2″</text>
+    </g>
+    <path d="M47 563h91m119 0h91" stroke="#e4e8e7" stroke-width="1.5"/>
+  </g>
+</svg>

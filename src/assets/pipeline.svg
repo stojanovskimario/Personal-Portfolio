@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" font-family="Arial, sans-serif" fill="#eaf8ff">
+  <title>KIII Docker build and publish workflow</title>
+  <defs>
+    <linearGradient id="bg" x2=".8" y2="1">
+      <stop stop-color="#c4eaff"/><stop offset="1" stop-color="#709ae8"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-30%" width="150%" height="180%">
+      <feDropShadow dy="22" stdDeviation="24" flood-color="#123879" flood-opacity=".35"/>
+    </filter>
+    <g id="check">
+      <circle r="16" fill="#65e2ad"/>
+      <path d="m-7 0 5 5 9-10" fill="none" stroke="#112a35" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="job">
+      <rect width="296" height="84" rx="14" fill="#223350" stroke="#415373" stroke-width="2"/>
+      <use href="#check" x="36" y="42"/>
+    </g>
+  </defs>
+  <path fill="url(#bg)" d="M0 0H1120V680H0Z"/>
+  <rect x="76" y="92" width="968" height="496" rx="25" fill="#121e34" filter="url(#shadow)"/>
+  <g transform="translate(126 152)">
+    <use href="#check"/>
+    <text x="35" y="9" font-size="31" font-weight="700">Docker Build &amp; Push</text>
+    <text x="876" y="7" font-size="23" text-anchor="end" fill="#9fb7d9">KIII-project</text>
+  </g>
+  <path d="M76 207H1044" stroke="#35445f" stroke-width="2"/>
+  <path d="M311 389H346Q365 389 365 370V327Q365 308 384 308H412M346 389Q365 389 365 408V451Q365 470 384 470H412M708 308H736Q755 308 755 327V451Q755 470 736 470H708M755 389H809" stroke="#81b4ff" stroke-width="4" fill="none"/>
+  <g font-size="24" font-weight="600">
+    <rect x="118" y="347" width="193" height="84" rx="14" fill="#285cc3"/>
+    <path d="M156 370v37m0-11q25 0 25-21" stroke="white" stroke-width="3" fill="none"/>
+    <circle cx="156" cy="371" r="6"/><circle cx="156" cy="407" r="6"/><circle cx="181" cy="373" r="6"/>
+    <text x="206" y="397">main</text>
+    <use href="#job" x="412" y="266"/><use href="#job" x="412" y="428"/>
+    <text x="480" y="316">Build frontend</text><text x="480" y="478">Build backend</text>
+    <rect x="809" y="347" width="194" height="84" rx="14" fill="#185076"/>
+    <text x="906" y="397" text-anchor="middle">Docker Hub</text>
+  </g>
+</svg>

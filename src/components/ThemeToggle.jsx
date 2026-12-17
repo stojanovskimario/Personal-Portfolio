@@ -1,20 +1,12 @@
+import { Sun, Moon } from 'lucide-react'
 import styles from '../styles/portfolio.module.css'
 
 export function ThemeToggle({ theme, onToggleTheme }) {
-  const nextTheme = theme === 'dark' ? 'light' : 'dark'
-
+  const dark = theme === 'dark'
   return (
-    <button
-      type="button"
-      className={styles.themeToggle}
-      onClick={onToggleTheme}
-      aria-label={`Switch to ${nextTheme} mode`}
-    >
-      <span className={styles.themeToggleIcon} aria-hidden="true">
-        {theme === 'dark' ? '☀' : '☾'}
-      </span>
-      {theme === 'dark' ? 'Light' : 'Dark'}
+    <button className={styles.themeToggle} onClick={onToggleTheme}
+      aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'}>
+      {dark ? <Sun size={20} /> : <Moon size={20} />}
     </button>
   )
 }
-

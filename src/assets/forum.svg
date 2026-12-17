@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 680" font-family="Arial, Helvetica, sans-serif" fill="#f7f8ff">
+  <title>Community forum with a discussion and a threaded reply</title>
+  <defs>
+    <linearGradient id="backdrop" x2=".7" y2="1">
+      <stop stop-color="#d1e7ff"/>
+      <stop offset="1" stop-color="#84abdd"/>
+    </linearGradient>
+    <linearGradient id="panel" x2=".88" y2="1">
+      <stop stop-color="#252c40"/>
+      <stop offset="1" stop-color="#121725"/>
+    </linearGradient>
+    <filter id="shadow" x="-35%" y="-45%" width="180%" height="210%">
+      <feDropShadow dx="5" dy="24" stdDeviation="28" flood-color="#122e53" flood-opacity=".32"/>
+      <feDropShadow dx="1" dy="5" stdDeviation="5" flood-color="#173561" flood-opacity=".23"/>
+    </filter>
+    <clipPath id="avatar"><circle r="32"/></clipPath>
+    <g id="profile" clip-path="url(#avatar)">
+      <circle r="32" fill="#ffb865"/>
+      <path d="M-28 32q2-16 27-16t28 16" fill="#465eca"/>
+      <path d="M-10 18v-8l-8-13 3-16L10-18 15-7l-1 8Q12 15 4 14v6q-5 6-14-2Z" fill="#f9ceac" stroke="#2b2331" stroke-width="1.5"/>
+      <path d="M-18 1q-9-6-5-17-1-8 7-8 4-8 11-4 11-6 15 1 11-1 9 9 5 9-6 10l-4-8Q2-7-11-9l-1 12Z" fill="#272234"/>
+      <ellipse cx="-15" rx="4" ry="5" fill="#f9ceac"/>
+      <path d="M-4-4v2m13-2v2M-3 6q2 4 7 1" fill="none" stroke="#241e31" stroke-linecap="round" stroke-width="2.2"/>
+    </g>
+    <g id="reply" clip-path="url(#avatar)">
+      <circle r="32" fill="#c8c0ff"/>
+      <path d="M-26 19C-28-5-18-28-2-27S24-15 25 19Z" fill="#2e2637"/>
+      <path d="M-25 36Q-21 16-3 16T25 36" fill="#e37852"/>
+      <path d="M-15-10Q-2-9 3-19q4 7 12 10L12 7q-2 6-8 7v5q-5 6-11-1v-6q-8-2-8-22Z" fill="#bd7556"/>
+      <path d="M-8-3v2m13-2v2m-10 7q3 3 7 0" fill="none" stroke="#322130" stroke-linecap="round" stroke-width="2.3"/>
+      <circle cx="-16" cy="5" r="3" fill="#fbe48d"/>
+      <circle cx="14" cy="5" r="3" fill="#fbe48d"/>
+    </g>
+  </defs>
+  <path fill="url(#backdrop)" d="M0 0H1120V680H0Z"/>
+  <rect x="123" y="83" width="874" height="514" rx="28" fill="url(#panel)" filter="url(#shadow)"/>
+  <path d="M123 174H997" stroke="#3e4559" stroke-width="2"/>
+  <path d="M165 128a20 20 0 1 1 11 18l-12 4 4-11Z" fill="#8fb9ff"/>
+  <circle cx="179" cy="128" r="2.8" fill="#20283b"/>
+  <circle cx="190" cy="128" r="2.8" fill="#20283b"/>
+  <text x="218" y="139" font-size="32" letter-spacing="-1.5" font-weight="700">Threads</text>
+  <rect x="764" y="106" width="192" height="46" rx="23" fill="#9bc5ff"/>
+  <path d="M790 129h16m-8-8v16" stroke="#142036" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="819" y="136" font-size="19" font-weight="700" fill="#142036">New thread</text>
+  <use href="#profile" x="202" y="248"/>
+  <text x="257" y="240" font-weight="700" font-size="22">Alex</text>
+  <text x="318" y="240" font-size="19" fill="#9ca9c3">·  2h ago</text>
+  <g fill="#a8b8d5">
+    <circle cx="925" cy="230" r="3.6"/><circle cx="937" cy="230" r="3.6"/><circle cx="949" cy="230" r="3.6"/>
+  </g>
+  <text x="257" y="297" font-size="33" font-weight="700" letter-spacing="-1">What are you building this week?</text>
+  <text x="257" y="340" font-size="22" fill="#c2cbdc">Share a project, a small win, or a work in progress.</text>
+  <g stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M282 382c-6-13-23-4-13 8l13 11 13-11c10-12-7-21-13-8Z" fill="#ff857e" stroke="#ff857e"/>
+    <path d="M368 389a13 12 0 1 1 7 10l-7 2 2-7Z" stroke="#b3c2dc"/>
+    <path d="m464 389 12-10v6q13 0 17 15-8-9-17-7v6Z" stroke="#b3c2dc"/>
+  </g>
+  <g font-size="19" font-weight="700">
+    <text x="309" y="396" fill="#ff9993">24</text>
+    <text x="405" y="396" fill="#b3c2dc">8</text>
+  </g>
+  <path d="M202 298V470q0 28 28 28h28" fill="none" stroke="#49566d" stroke-width="2.5"/>
+  <use href="#reply" transform="translate(305 498) scale(.85)"/>
+  <text x="354" y="486" font-weight="700" font-size="21">Maya</text>
+  <text x="421" y="486" font-size="18" fill="#9ca9c3">·  45m ago</text>
+  <text x="354" y="527" font-size="22" fill="#dce3f1">I just shipped dark mode for my portfolio!</text>
+</svg>
