@@ -178,7 +178,7 @@
 .portrait {
   display: grid;
   place-items: center;
-  padding-block: 16px 26px;
+  padding-block: 21px;
   background: radial-gradient(circle, var(--edge) .8px, transparent 1px) center / 22px 22px;
 }
 
@@ -186,7 +186,6 @@
   width: min(76%, 390px);
   height: auto;
   border-radius: 50%;
-  box-shadow: 10px 10px 0 var(--accent);
 }
 
 .section {

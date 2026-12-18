@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowDown, Eye } from 'lucide-react'
-import portrait from '../assets/slika-matura.jpg'
+import portrait from '../assets/portrait.png'
 import styles from '../styles/portfolio.module.css'
 
 export function Hero() {
@@ -21,7 +21,7 @@ export function Hero() {
         </div>
       </div>
       <div className={styles.portrait}>
-        <img src={portrait} width="400" height="400" alt="Mario Stojanovski" />
+        <img src={portrait} width="394" height="394" alt="Mario Stojanovski" />
       </div>
     </section>
   )
